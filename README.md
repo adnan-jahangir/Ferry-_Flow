@@ -41,3 +41,8 @@ Then run `ferryflow3d`.
 - If you put a file named `ferry.obj` in the same folder, the game can use it as the ferry model (press O).
 - All textures and sounds are made in code, so no extra files are needed.
 
+
+## 🎥 Project Demo
+<img width="1672" height="941" alt="FerryFlow_ IIUC Harbor Simulation" src="https://github.com/user-attachments/assets/f0fde5b6-67c8-45e0-a427-611bf8a05f93" />
+▶ [Watch Full Gameplay on YouTube](https://youtu.be/d5QT8R746DY)
+
